@@ -6,6 +6,10 @@
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:6D28D9,25:4F46E5,55:2563EB,80:06B6D4,100:14B8A6&text=Himanshu%20Agarwal&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20UI%20Engineer%20%E2%80%A2%20Problem%20Solver&descAlignY=58&descSize=18"/>
 </p>
 
+# Himanshu Agarwal | Web Developer in India
+
+I'm **Himanshu Agarwal**, a web developer in India and full-stack developer building modern websites and web applications with React, Next.js, Node.js, and MongoDB. This GitHub profile showcases my web development projects, open-source work, and code. Visit my [web developer portfolio](https://www.thehimanshu.me) to learn more about my work and experience.
+
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=24&duration=3000&pause=1000&color=7C3AED&center=true&vCenter=true&width=900&lines=Hi+there%2C+I%27m+Himanshu+Agarwal;Crafting+premium+web+experiences;Full+Stack+Developer+from+India;Building+fast%2C+modern+%26+beautiful+products"/>
 </p>

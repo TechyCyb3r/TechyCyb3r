@@ -6,9 +6,9 @@
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:6D28D9,25:4F46E5,55:2563EB,80:06B6D4,100:14B8A6&text=Himanshu%20Agarwal&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20UI%20Engineer%20%E2%80%A2%20Problem%20Solver&descAlignY=58&descSize=18"/>
 </p>
 
-# Himanshu Agarwal | Web Developer in India
+# Himanshu Agarwal | Full Stack Web Developer & Software Developer
 
-I'm **Himanshu Agarwal**, a web developer in India and full-stack developer building modern websites and web applications with React, Next.js, Node.js, and MongoDB. This GitHub profile showcases my web development projects, open-source work, and code. Visit my [web developer portfolio](https://www.thehimanshu.me) to learn more about my work and experience.
+I'm **Himanshu Agarwal**, a Full Stack Web Developer and Software Developer in India, building modern websites and web applications with React, Next.js, Node.js, and MongoDB. My software engineering focus includes frontend and backend development, API design, data modeling, and practical application architecture. I'm open to Software Engineer opportunities where I can contribute through hands-on full-stack development. Explore my [web developer portfolio](https://www.thehimanshu.me) for projects and services, or connect on [LinkedIn](https://www.linkedin.com/in/himanshuagarwal04/).
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=24&duration=3000&pause=1000&color=7C3AED&center=true&vCenter=true&width=900&lines=Hi+there%2C+I%27m+Himanshu+Agarwal;Crafting+premium+web+experiences;Full+Stack+Developer+from+India;Building+fast%2C+modern+%26+beautiful+products"/>
@@ -30,7 +30,7 @@ I'm **Himanshu Agarwal**, a web developer in India and full-stack developer buil
 <tr>
 <td width="62%" valign="top">
 
-I'm **Himanshu Agarwal**, a **Full Stack Developer from India** building responsive web applications and polished digital experiences with React, Next.js, Node.js, Express, and MongoDB. Explore my [developer portfolio](https://www.thehimanshu.me) for selected projects, technical skills, and services.
+I'm **Himanshu Agarwal**, a **Full Stack Web Developer and Software Developer from India** building responsive web applications and polished digital experiences with React, Next.js, Node.js, Express, and MongoDB. My work applies software engineering practices to full-stack application development. Explore my [developer portfolio](https://www.thehimanshu.me) for selected projects, technical skills, and services.
 
 - 🎨 I love crafting elegant UI with attention to detail
 - ⚙️ I build scalable frontend and backend systems
@@ -51,7 +51,7 @@ I'm **Himanshu Agarwal**, a **Full Stack Developer from India** building respons
 
 ```javascript
 const himanshu = {
-  role: "Full Stack Developer",
+  role: "Full Stack Web Developer",
   location: "India 🇮🇳",
   focus: ["Premium UI", "Scalable Apps", "Clean Architecture"],
   learning: ["Next.js", "TypeScript", "Cloud", "System Design"],
@@ -378,7 +378,7 @@ Interests:
 <p align="center">
   <a href="https://www.thehimanshu.me"><img src="https://img.shields.io/badge/🌐_Portfolio-111827?style=for-the-badge"/></a>
   <a href="mailto:himanshuagarwalskr@gmail.com"><img src="https://img.shields.io/badge/📩_Gmail-EA4335?style=for-the-badge"/></a>
-  <a href="https://www.linkedin.com/in/himanshuagarwal04"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/></a>
+  <a href="https://www.linkedin.com/in/himanshuagarwal04/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/></a>
   <a href="https://github.com/TechyCyb3r"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/></a>
 </p>
 

@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://thehimanshu.tech"><img src="https://img.shields.io/badge/🌐_Portfolio-Visit_Now-111827?style=for-the-badge"/></a>
+  <a href="https://www.thehimanshu.me"><img src="https://img.shields.io/badge/🌐_Portfolio-Visit_Now-111827?style=for-the-badge"/></a>
   <a href="mailto:himanshuagarwalskr@gmail.com"><img src="https://img.shields.io/badge/📩_Email-Contact_Me-EA4335?style=for-the-badge"/></a>
   <a href="https://www.linkedin.com/in/himanshuagarwal04/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/></a>
   <a href="https://github.com/TechyCyb3r"><img src="https://img.shields.io/github/followers/TechyCyb3r?style=for-the-badge&logo=github"/></a>
@@ -26,7 +26,7 @@
 <tr>
 <td width="62%" valign="top">
 
-I'm **Himanshu Agarwal**, a passionate **Full Stack Developer** focused on building clean, fast, and premium digital experiences.
+I'm **Himanshu Agarwal**, a **Full Stack Developer from India** building responsive web applications and polished digital experiences with React, Next.js, Node.js, Express, and MongoDB. Explore my [developer portfolio](https://www.thehimanshu.me) for selected projects, technical skills, and services.
 
 - 🎨 I love crafting elegant UI with attention to detail
 - ⚙️ I build scalable frontend and backend systems
@@ -120,50 +120,38 @@ const himanshu = {
 <tr>
 <td width="50%" valign="top">
 
-### 💰 SecureFin
+### 👥 WorkSphere HRMS
 <p>
-A modern finance dashboard with a premium UI, authentication flow, responsive layout, and performance-first experience.
+A full-stack HRMS platform for employee records, attendance, leave, payroll, and role-based workflows.
 </p>
 
-**Stack:** React • Next.js • Tailwind • Node.js • MongoDB
-
-**Highlights:**
-- Clean dashboard UX
-- Auth-focused workflows
-- Responsive & scalable UI
-- Production-ready structure
+**Stack:** Next.js • TypeScript • MongoDB • Tailwind CSS
 
 <p>
-<a href="https://github.com/TechyCyb3r/securefin">
+<a href="https://github.com/TechyCyb3r/worksphere_hrms">
 <img src="https://img.shields.io/badge/View_Repository-111827?style=for-the-badge&logo=github"/>
 </a>
-<a href="https://securefin.thehimanshu.tech">
-<img src="https://img.shields.io/badge/Explore_Code-7C3AED?style=for-the-badge"/>
+<a href="https://worksphere.thehimanshu.me">
+<img src="https://img.shields.io/badge/Visit_Live_Project-7C3AED?style=for-the-badge"/>
 </a>
 </p>
 
 </td>
 <td width="50%" valign="top">
 
-### 📈 Stock Screener
+### 💰 SecureFin
 <p>
-A stock discovery platform built for fast filtering, searching, and a clean analytics-style experience.
+A loan application platform with applicant document uploads and an admin dashboard for application management and status tracking.
 </p>
 
-**Stack:** UI-heavy frontend • Search • Filters • Responsive Layout
-
-**Highlights:**
-- Fast search experience
-- Dynamic filters
-- Dashboard-like UI
-- Performance-optimized interactions
+**Stack:** React • TypeScript • Express • MongoDB
 
 <p>
-<a href="https://github.com/TechyCyb3r/stock-screener">
+<a href="https://github.com/TechyCyb3r/securefin">
 <img src="https://img.shields.io/badge/View_Repository-111827?style=for-the-badge&logo=github"/>
 </a>
-<a href="https://stockscreener.thehimanshu.tech">
-<img src="https://img.shields.io/badge/See_Live_Style-06B6D4?style=for-the-badge"/>
+<a href="https://securefin.thehimanshu.me">
+<img src="https://img.shields.io/badge/Explore_Live_Project-7C3AED?style=for-the-badge"/>
 </a>
 </p>
 
@@ -172,22 +160,19 @@ A stock discovery platform built for fast filtering, searching, and a clean anal
 <tr>
 <td width="50%" valign="top">
 
-### 🛂 Passport Management System
+### 📈 Live Stock Screener
 <p>
-A full stack workflow application for passport management with clean UX and essential CRUD flows.
+A React and TypeScript stock screener interface with fast search, filtering, and a clean analytics-style experience.
 </p>
 
-**Stack:** Authentication • CRUD • REST APIs • Responsive Interface
-
-**Highlights:**
-- Secure login experience
-- Efficient data management
-- REST-based architecture
-- Structured UI components
+**Stack:** React • TypeScript • Vite • Tailwind CSS
 
 <p>
-<a href="https://github.com/TechyCyb3r/passportMgt">
+<a href="https://github.com/TechyCyb3r/stock-screener">
 <img src="https://img.shields.io/badge/View_Repository-111827?style=for-the-badge&logo=github"/>
+</a>
+<a href="https://stockscreener.thehimanshu.me">
+<img src="https://img.shields.io/badge/Visit_Live_Project-06B6D4?style=for-the-badge"/>
 </a>
 </p>
 
@@ -196,23 +181,17 @@ A full stack workflow application for passport management with clean UX and esse
 
 ### 📝 iNoteX
 <p>
-A secure notes application built with the MERN stack and designed for a smooth everyday workflow.
+A full-stack cloud note-taking app with account-based note management and JWT authentication.
 </p>
 
-**Stack:** MERN • JWT Auth • Notes CRUD • Responsive Design
-
-**Highlights:**
-- Simple and secure note-taking
-- Fast user experience
-- Clean responsive interface
-- Built for consistency
+**Stack:** React • Node.js • Express • MongoDB
 
 <p>
 <a href="https://github.com/TechyCyb3r/iNoteX">
 <img src="https://img.shields.io/badge/View_Repository-111827?style=for-the-badge&logo=github"/>
 </a>
-<a href="https://inotex.thehimanshu.tech">
-<img src="https://img.shields.io/badge/Check_Features-EC4899?style=for-the-badge"/>
+<a href="https://inotex.thehimanshu.me">
+<img src="https://img.shields.io/badge/Visit_Live_Project-EC4899?style=for-the-badge"/>
 </a>
 </p>
 
@@ -221,48 +200,78 @@ A secure notes application built with the MERN stack and designed for a smooth e
 <tr>
 <td width="50%" valign="top">
 
-### 🎬 Netflix Clone
+### 🎬 Netflix-Inspired Landing Page
 <p>
-A sleek Netflix-inspired landing page focused on visual polish, responsiveness, and modern presentation.
+A responsive Netflix-inspired landing experience focused on visual polish, clean layouts, and interactive UI details.
 </p>
 
-**Stack:** Responsive Layout • Modern Design • UI Polish
-
-**Highlights:**
-- Strong visual hierarchy
-- Smooth responsive layout
-- Premium look and feel
-- Great practice project
+**Stack:** HTML • CSS • JavaScript
 
 <p>
 <a href="https://github.com/TechyCyb3r/Netflix-Clone">
 <img src="https://img.shields.io/badge/View_Repository-111827?style=for-the-badge&logo=github"/>
 </a>
-<a href="https://netflix.thehimanshu.tech">
-<img src="https://img.shields.io/badge/Explore_Design-FF3D71?style=for-the-badge"/>
+<a href="https://netflixclone.thehimanshu.me">
+<img src="https://img.shields.io/badge/Visit_Live_Project-FF3D71?style=for-the-badge"/>
 </a>
 </p>
 
 </td>
 <td width="50%" valign="top">
 
-### ✨ Want a custom build?
+### 📄 DocEditor
 <p>
-I can turn any idea into a premium full stack experience with a strong UI, clean codebase, and scalable architecture.
+A full-stack document editor for creating, editing, and managing documents through a React interface.
 </p>
 
-**Best for:**
-- SaaS landing pages
-- Dashboards
-- Portfolio sites
-- Authentication flows
+**Stack:** React • Node.js • Express • Tailwind CSS
 
 <p>
-<a href="mailto:himanshuagarwalskr@gmail.com">
-<img src="https://img.shields.io/badge/Start_a_Conversation-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<a href="https://github.com/TechyCyb3r/docEditor">
+<img src="https://img.shields.io/badge/View_Repository-111827?style=for-the-badge&logo=github"/>
 </a>
-<a href="https://thehimanshu.tech">
-<img src="https://img.shields.io/badge/Visit_Portfolio-111827?style=for-the-badge"/>
+<a href="https://doceditor.thehimanshu.me">
+<img src="https://img.shields.io/badge/Visit_Live_Project-7C3AED?style=for-the-badge"/>
+</a>
+</p>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📰 News App
+<p>
+A news reader with News API integration, category-based browsing, and a responsive Bootstrap-powered layout.
+</p>
+
+**Stack:** React • News API • Bootstrap
+
+<p>
+<a href="https://github.com/TechyCyb3r/newsApp">
+<img src="https://img.shields.io/badge/View_Repository-111827?style=for-the-badge&logo=github"/>
+</a>
+<a href="https://mynewsapp.thehimanshu.me">
+<img src="https://img.shields.io/badge/Visit_Live_Project-06B6D4?style=for-the-badge"/>
+</a>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+### ✨ TextUtils
+<p>
+A text utility for formatting, analyzing, and cleaning written content with a simple responsive interface.
+</p>
+
+**Stack:** React • CSS • Bootstrap
+
+<p>
+<a href="https://github.com/TechyCyb3r/TextUtils">
+<img src="https://img.shields.io/badge/View_Repository-111827?style=for-the-badge&logo=github"/>
+</a>
+<a href="https://textutils.thehimanshu.me">
+<img src="https://img.shields.io/badge/Visit_Live_Project-EC4899?style=for-the-badge"/>
 </a>
 </p>
 
@@ -363,7 +372,7 @@ Interests:
 ## 🤝 Let's Connect
 
 <p align="center">
-  <a href="https://thehimanshu.tech"><img src="https://img.shields.io/badge/🌐_Portfolio-111827?style=for-the-badge"/></a>
+  <a href="https://www.thehimanshu.me"><img src="https://img.shields.io/badge/🌐_Portfolio-111827?style=for-the-badge"/></a>
   <a href="mailto:himanshuagarwalskr@gmail.com"><img src="https://img.shields.io/badge/📩_Gmail-EA4335?style=for-the-badge"/></a>
   <a href="https://www.linkedin.com/in/himanshuagarwal04"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/></a>
   <a href="https://github.com/TechyCyb3r"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/></a>
